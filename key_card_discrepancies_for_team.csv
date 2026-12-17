@@ -1,0 +1,6 @@
+Key Card ID,Building System Name,Internal System Name,Issue Type
+00101, Sno Ochoa,Alice Smith,Name Mismatch
+00102,Bob Jones,Robert Jones,Name Mismatch
+00103,Charlie Brown,,Missing from Internal Report
+00104,,Diana Prince,Missing from Building Report
+00105,,,Missing from Building Report
